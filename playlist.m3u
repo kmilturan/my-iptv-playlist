@@ -10,6 +10,8 @@ https://live.itv.az/itv.m3u8
 #EXTINF:-1 tvg-id="KhazarTV.az" tvg-group="Azerbaycan" group-title="Azerbaycan",Xəzər TV
 https://xezer.tvstream.az/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="StarTV.tr" tvg-group="Turkiye - Esas" group-title="Turkiye - Esas",Star TV
+https://live.livestreamtv.ca/azstar/ngrp:azstar/playlist.m3u8
+#EXTINF:-1 tvg-id="StarTV.tr" tvg-group="Turkiye - Esas" group-title="Turkiye - Esas",Star TV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="AHaber.tr" tvg-group="Xeber" group-title="Xeber",A Haber
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
@@ -104,7 +106,7 @@ https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",Aznews TV (720p) [Not 24/7]
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",24 TV (720p)
-https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
+https://tv.ensonhaber.com/tv24/tv24.m3u8
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",360 (720p)
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",4U TV (720p)
@@ -127,7 +129,7 @@ https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8
 https://starmenajo.com/hls/almahriah/index.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Altas TV (720p)
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Anadolu Net TV (720p)
+#EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Anadolu Net TV (1080p)
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Aras TV (720p)
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
@@ -258,7 +260,7 @@ https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",Haber Global (720p)
 https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",Haber61 TV (720p)
-https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8
+https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",Halk TV (1080p)
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
 #EXTINF:-1 tvg-group="Idman" group-title="Idman",HTSpor TV (1080p)
@@ -305,7 +307,7 @@ https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",KRT (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8
-#EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Lalegul TV (1080p)
+#EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Lalegul TV (720p)
 https://lbl.netmedya.net/hls/lalegultv.m3u8
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",Life TV (1080p)
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
@@ -356,7 +358,7 @@ https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Power Love (1080p)
 https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Power TV (1080p)
-https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",PowerTurk Akustik (1080p)
 https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",PowerTurk Slow (1080p)
@@ -397,8 +399,8 @@ https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",TRT 2 (1440p)
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",TRT 3 (720p)
-https://tv-trt3.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",TRT 3 (1080p)
+https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F418740351278f04c94b243
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",TRT Arabi (1440p)
 https://tv-trtarabi.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",TRT Avaz (1440p)
@@ -502,37 +504,37 @@ https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",BEGEN TV
 https://ip44.radyotelekomtv.com:3958/stream/play.m3u8
 #EXTINF:-1 tvg-group="Azerbaycan" group-title="Azerbaycan",kanal-65
-https://v2.catcast.tv/content/47437/index.m3u8?token=948eb2edd75e7b75a6dbe95a7e385d6a
+https://v2.catcast.tv/content/47437/index.m3u8?token=05e1ddd211d8562feea18eb2a2e71d65
 #EXTINF:-1 tvg-group="Azerbaycan" group-title="Azerbaycan",now-music
-https://v2.catcast.tv/content/48694/index.m3u8?token=00bdbc7b23759152982078577d694380
+https://v2.catcast.tv/content/48694/index.m3u8?token=d230136ee08b33288bbf80d5b831fa73
 #EXTINF:-1 tvg-group="Azerbaycan" group-title="Azerbaycan",rihatmusic
-https://v2.catcast.tv/content/48076/index.m3u8?token=b763599dbd96c22cae823c84e2471027
+https://v2.catcast.tv/content/48076/index.m3u8?token=15f8502ca49ef0df57514271185cf710
 #EXTINF:-1 tvg-group="Azerbaycan" group-title="Azerbaycan",turkuzplay1
-https://v2.catcast.tv/content/48591/index.m3u8?token=860502bc00b608c6334577423a426aae
+https://v2.catcast.tv/content/48591/index.m3u8?token=e98061895b4ef6a31ae4fe0fa51969ac
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",kino-1
-https://kino-1.catcast.tv/content/38617/index.m3u8?token=cb0d5362ba142be939692e61a151dde6
+https://kino-1.catcast.tv/content/38617/index.m3u8?token=017e5dfd711a6a2cb6ca337ca4ac5dd1
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Strax-TV
-https://s.catcast.tv/content/34816/index.m3u8?token=70130134fe5847059471a18d4d532bfc
+https://s.catcast.tv/content/34816/index.m3u8?token=eae0aef4aee0efafd722e88478b7ea84
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Fenix SSSR
-https://v2.catcast.tv/content/40102/index.m3u8?token=d90651febb52b93740a3124b0142f1a3
+https://v2.catcast.tv/content/40102/index.m3u8?token=e499aa6dcf38ba43ac6f4e4a2c02a72d
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Detektiv-TV
-https://cityeden.catcast.tv/content/41327/index.m3u8?token=3a4ab52016a44d822a6494047102f878
+https://cityeden.catcast.tv/content/41327/index.m3u8?token=00a547ccdf7e933dbfa4170b56171d64
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Action-TV
-https://v2.catcast.tv/content/36517/index.m3u8?token=068116327fd23173066006e61c991769
+https://v2.catcast.tv/content/36517/index.m3u8?token=6b6f2c7f3ee745503fe5e66024b3d4dc
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Komedi-az-TV
-https://v2.catcast.tv/content/50370/index.m3u8?token=6d4c7f9453e6a955713f2fe954080ff3
+https://v2.catcast.tv/content/50370/index.m3u8?token=dc4b8eed28a1863a8d71015d1ede86ec
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",PlayerCinema-TV
-https://v2.catcast.tv/content/50372/index.m3u8?token=1ed8c33a22b2e83cf7c08307a4577bc1
+https://v2.catcast.tv/content/50372/index.m3u8?token=77d091370c816949ae4b18500c921bb2
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",PlayerFilmAzerbaycan-TV
-https://v2.catcast.tv/content/50472/index.m3u8?token=35daa2cc18ac89a3d87e2e9bce8aa767
+https://v2.catcast.tv/content/50472/index.m3u8?token=de64bd3fefb4f5423eed96beb127a733
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Azeri-Retro filmler
-https://v2.catcast.tv/content/50852/index.m3u8?token=36410bb875a5578e88bc21aecb59d4a6
+https://v2.catcast.tv/content/50852/index.m3u8?token=19700b6e44c7d76fc941a55e2280b863
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",playercinema-hind_filmleri-2
-https://v2.catcast.tv/content/50892/index.m3u8?token=1ea0abc4465cebaa140018dc4e5d105c
+https://v2.catcast.tv/content/50892/index.m3u8?token=45ef3fb6a69bed0959c99ef8df4a57c2
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",playercinema-hind_filmleri-5
-https://v2.catcast.tv/content/50895/index.m3u8?token=553803508f4f08323e57612fa07f4c12
+https://v2.catcast.tv/content/50895/index.m3u8?token=bd2a01fa927715ee9b5aa3758757f409
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",playercinema-premium-5
-https://v2.catcast.tv/content/50961/index.m3u8?token=bd59b62e74bad415332e1d5cf70458f1
+https://v2.catcast.tv/content/50961/index.m3u8?token=12bb0e0fe5fcff916e5870fbd427ccf3
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Cinema
 http://s7.merlive.am/sinema/index.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Domkino
