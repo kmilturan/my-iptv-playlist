@@ -99,7 +99,7 @@ http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8
 https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-group="Xeber" group-title="Xeber",Aznews TV (720p) [Not 24/7]
 https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8
-#EXTINF:-1 tvg-group="Xeber" group-title="Xeber",CBC (Azerbaijan) [Geo-blocked]
+#EXTINF:-1 tvg-group="Xeber" group-title="Xeber",CBC [Geo-blocked]
 http://185.118.50.218/cbc/video.m3u8
 #EXTINF:-1 tvg-group="Digər Kanallar" group-title="Digər Kanallar",Dunya TV [Geo-blocked]
 http://185.118.50.218/dunyatv/video.m3u8
