@@ -1,44 +1,76 @@
-name: Auto Update IPTV Playlist
+name: Auto Update IPTV Playlist & EPG
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Hər 2 saatdan bir avtomatik işləyir
+    - cron: '30 */6 * * *' # Her 6 saatte bir otomatik çalışır
   workflow_dispatch:
+    inputs:
+      skip_probe:
+        description: 'ffprobe kontrolünü atla (hızlı güncelleme)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
   push:
     branches:
       - main
     paths:
-      - 'update_playlist.py'
+      - 'scripts/build_playlist.py'
+      - 'config/**'
       - 'sources.txt'
+      - '.github/workflows/autoupdate.yml'
 
 permissions:
   contents: write
 
+concurrency:
+  group: iptv-autoupdate
+  cancel-in-progress: false
+
 jobs:
   update-playlist:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-latest
 
     steps:
-    - name: Repozitoriyanı yüklə
-      uses: actions/checkout@v4
-      with:
-        persist-credentials: true
-        fetch-depth: 1
+      - name: Repoyu indir
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
 
-    - name: Python mühitini qur
-      uses: actions/setup-python@v5
-      with:
-        python-version: '3.11'
+      - name: Python ortamını kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
-    - name: Ana IPTV skriptini işə sal
-      run: python update_playlist.py
+      - name: FFmpeg kur
+        if: github.event.inputs.skip_probe != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
 
-    - name: Dəyişiklikləri yoxla və göndər
-      run: |
-        git config --global user.name "github-actions[bot]"
-        git config --global user.email "github-actions[bot]@users.noreply.github.com"
-        git status
-        git add playlist.m3u
-        if [ -f "sources.txt" ]; then git add sources.txt; fi
-        git commit -m "Auto update playlist [skip ci]" || echo "No changes to commit"
-        git push origin main --force
+      - name: Playlist ve sıkıştırılmış EPG oluştur
+        run: |
+          if [ "${{ github.event.inputs.skip_probe }}" = "true" ]; then
+            python scripts/build_playlist.py --mode ci --no-probe
+          else
+            python scripts/build_playlist.py --mode ci --workers 16 --timeout 7
+          fi
+
+      - name: Değişiklikleri doğrula ve gönder
+        run: |
+          LINE_COUNT=$(wc -l < playlist.m3u)
+          if [ "$LINE_COUNT" -lt 40 ]; then
+            echo "HATA: playlist.m3u beklenmedik şekilde küçük ($LINE_COUNT satır), commit atılmadı."
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add playlist.m3u playlist_clean.m3u epg.xml.gz STATUS.md report.json
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+          else
+            git commit -m "chore: update verified playlist and EPG [skip ci]"
+            git push origin HEAD:main
+          fi
