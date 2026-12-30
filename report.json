@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30 20:51 UTC",
+  "updated_at": "2026-12-30 20:54 UTC",
   "mode": "ci",
   "stats": {
     "raw_entries": 572,
     "unique_candidates": 269,
-    "unique_channels": 171,
-    "full_entries": 188,
-    "dropped": 95,
-    "epg_matched_channels": 47,
-    "epg_programmes": 4099,
-    "epg_size_kb": 430.3
+    "unique_channels": 162,
+    "full_entries": 179,
+    "dropped": 89,
+    "epg_matched_channels": 44,
+    "epg_programmes": 3851,
+    "epg_size_kb": 427.5
   },
   "channels": [
     {
@@ -21,9 +21,9 @@
       "source": "iptv_org_az",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 1762,
+      "latency_ms": 1291,
       "geo_preserved": false,
-      "score": 186.4,
+      "score": 187.57,
       "epg": "iptvx_lite:aztv"
     },
     {
@@ -49,9 +49,9 @@
       "source": "dearbulut_az",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 4205,
+      "latency_ms": 5297,
       "geo_preserved": false,
-      "score": 190.69,
+      "score": 187.96,
       "epg": ""
     },
     {
@@ -63,9 +63,9 @@
       "source": "curated_fallback",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 1569,
+      "latency_ms": 1108,
       "geo_preserved": false,
-      "score": 200.08,
+      "score": 201.23,
       "epg": "iptvx_lite:xezer"
     },
     {
@@ -91,9 +91,9 @@
       "source": "iptv_org_az",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 1656,
+      "latency_ms": 1244,
       "geo_preserved": false,
-      "score": 198.66,
+      "score": 199.69,
       "epg": ""
     },
     {
@@ -105,9 +105,9 @@
       "source": "free_tv_az",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4453,
+      "latency_ms": 4082,
       "geo_preserved": false,
-      "score": 194.87,
+      "score": 195.79,
       "epg": ""
     },
     {
@@ -119,9 +119,9 @@
       "source": "free_tv_az",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4710,
+      "latency_ms": 5761,
       "geo_preserved": false,
-      "score": 194.22,
+      "score": 191.6,
       "epg": ""
     },
     {
@@ -133,9 +133,9 @@
       "source": "iptv_org_az",
       "geo_protected": true,
       "height": 540,
-      "latency_ms": 1604,
+      "latency_ms": 2186,
       "geo_preserved": false,
-      "score": 152.79,
+      "score": 151.34,
       "epg": ""
     },
     {
@@ -147,9 +147,9 @@
       "source": "iptv_org_az",
       "geo_protected": false,
       "height": 360,
-      "latency_ms": 5531,
+      "latency_ms": 8318,
       "geo_preserved": false,
-      "score": 156.97,
+      "score": 150.0,
       "epg": ""
     },
     {
@@ -175,9 +175,23 @@
       "source": "qazim_all",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2368,
+      "latency_ms": 2891,
       "geo_preserved": false,
-      "score": 176.88,
+      "score": 175.57,
+      "epg": ""
+    },
+    {
+      "id": "AyazTV.az",
+      "name": "Ayaz TV (Ehtiyat)",
+      "group": "Azərbaycan",
+      "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
+      "logo": "https://www.ayaztv.com/storage/assets/site_logo.png",
+      "source": "iptv_org_az",
+      "geo_protected": false,
+      "height": 360,
+      "latency_ms": 6847,
+      "geo_preserved": false,
+      "score": 153.68,
       "epg": ""
     },
     {
@@ -189,9 +203,9 @@
       "source": "free_tv_az",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 670,
+      "latency_ms": 1298,
       "geo_preserved": false,
-      "score": 192.32,
+      "score": 190.75,
       "epg": ""
     },
     {
@@ -203,9 +217,9 @@
       "source": "iptv_org_az",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2005,
+      "latency_ms": 3537,
       "geo_preserved": false,
-      "score": 185.79,
+      "score": 181.96,
       "epg": ""
     },
     {
@@ -217,9 +231,9 @@
       "source": "iptv_org_az",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 821,
+      "latency_ms": 1468,
       "geo_preserved": false,
-      "score": 200.75,
+      "score": 199.13,
       "epg": ""
     },
     {
@@ -240,28 +254,28 @@
       "id": "ATV.tr",
       "name": "ATV",
       "group": "Türkiyə",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
       "logo": "https://i.imgur.com/HyVUwFC.png",
-      "source": "iptv_org_tr",
+      "source": "dearbulut_tr",
       "geo_protected": true,
-      "height": 1080,
-      "latency_ms": 4302,
+      "height": 360,
+      "latency_ms": 2658,
       "geo_preserved": false,
-      "score": 187.25,
+      "score": 149.75,
       "epg": "iptvx_lite:atv-hd-tr"
     },
     {
       "id": "ATV.tr",
       "name": "ATV (Ehtiyat)",
       "group": "Türkiyə",
-      "url": "http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
       "logo": "https://i.imgur.com/HyVUwFC.png",
-      "source": "dearbulut_tr",
+      "source": "iptv_org_tr",
       "geo_protected": true,
-      "height": 360,
-      "latency_ms": 1246,
-      "geo_preserved": false,
-      "score": 153.28,
+      "height": 0,
+      "latency_ms": 0,
+      "geo_preserved": true,
+      "score": 105.0,
       "epg": "iptvx_lite:atv-hd-tr"
     },
     {
@@ -273,9 +287,9 @@
       "source": "qazim_all",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 1626,
+      "latency_ms": 2745,
       "geo_preserved": false,
-      "score": 187.74,
+      "score": 184.94,
       "epg": "iptvx_lite:kanal-d-hd"
     },
     {
@@ -287,9 +301,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 5414,
+      "latency_ms": 9914,
       "geo_preserved": false,
-      "score": 183.87,
+      "score": 172.62,
       "epg": "iptvx_lite:kanal-d-hd"
     },
     {
@@ -301,9 +315,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 4850,
+      "latency_ms": 4394,
       "geo_preserved": false,
-      "score": 188.28,
+      "score": 189.42,
       "epg": "iptv_epg_tr:ShowTV.tr"
     },
     {
@@ -315,9 +329,9 @@
       "source": "qazim_all",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 1559,
+      "latency_ms": 2536,
       "geo_preserved": false,
-      "score": 175.9,
+      "score": 173.46,
       "epg": "iptv_epg_tr:ShowTV.tr"
     },
     {
@@ -329,9 +343,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 1818,
+      "latency_ms": 2807,
       "geo_preserved": false,
-      "score": 174.86,
+      "score": 172.38,
       "epg": "iptv_epg_tr:StarTV.tr"
     },
     {
@@ -343,9 +357,9 @@
       "source": "qazim_all",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 5191,
+      "latency_ms": 6765,
       "geo_preserved": false,
-      "score": 166.82,
+      "score": 162.89,
       "epg": "iptv_epg_tr:StarTV.tr"
     },
     {
@@ -357,9 +371,9 @@
       "source": "iptv_org_tr",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 5535,
+      "latency_ms": 7218,
       "geo_preserved": false,
-      "score": 172.16,
+      "score": 167.95,
       "epg": "iptv_epg_tr:NOWTV.tr"
     },
     {
@@ -370,10 +384,10 @@
       "logo": "https://i.imgur.com/5EYjWK7.png",
       "source": "dearbulut_tr",
       "geo_protected": true,
-      "height": 720,
-      "latency_ms": 8353,
-      "geo_preserved": false,
-      "score": 167.52,
+      "height": 0,
+      "latency_ms": 0,
+      "geo_preserved": true,
+      "score": 107.4,
       "epg": "iptv_epg_tr:NOWTV.tr"
     },
     {
@@ -399,9 +413,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 5964,
+      "latency_ms": 9514,
       "geo_preserved": false,
-      "score": 185.49,
+      "score": 176.62,
       "epg": "iptv_epg_tr:BEYAZTV.tr"
     },
     {
@@ -427,9 +441,9 @@
       "source": "rideordie16_tr",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 1686,
+      "latency_ms": 2364,
       "geo_preserved": false,
-      "score": 163.98,
+      "score": 162.29,
       "epg": "iptv_epg_tr:Teve2.tr"
     },
     {
@@ -469,37 +483,37 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2690,
+      "latency_ms": 3735,
       "geo_preserved": false,
-      "score": 193.68,
+      "score": 191.06,
       "epg": "iptv_epg_tr:360.tr"
     },
     {
       "id": "TRT2.tr",
       "name": "TRT 2",
       "group": "Türkiyə",
-      "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
-      "logo": "https://i.ibb.co/0JcxnSL/trt-2.png",
-      "source": "rideordie16_tr",
-      "geo_protected": false,
+      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+      "logo": "https://i.imgur.com/lNWrOE2.png",
+      "source": "free_tv_tr",
+      "geo_protected": true,
       "height": 720,
-      "latency_ms": 1687,
+      "latency_ms": 6533,
       "geo_preserved": false,
-      "score": 180.98,
+      "score": 181.07,
       "epg": "iptv_epg_tr:TRT2.tr"
     },
     {
       "id": "TRT2.tr",
       "name": "TRT 2 (Ehtiyat)",
       "group": "Türkiyə",
-      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
-      "logo": "https://i.imgur.com/lNWrOE2.png",
-      "source": "free_tv_tr",
-      "geo_protected": true,
+      "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
+      "logo": "https://i.ibb.co/0JcxnSL/trt-2.png",
+      "source": "rideordie16_tr",
+      "geo_protected": false,
       "height": 720,
-      "latency_ms": 8692,
+      "latency_ms": 1758,
       "geo_preserved": false,
-      "score": 175.67,
+      "score": 180.8,
       "epg": "iptv_epg_tr:TRT2.tr"
     },
     {
@@ -511,9 +525,9 @@
       "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 1666,
+      "latency_ms": 126,
       "geo_preserved": false,
-      "score": 181.03,
+      "score": 184.88,
       "epg": "iptvx_lite:trt-turk-tr"
     },
     {
@@ -525,9 +539,9 @@
       "source": "free_tv_tr",
       "geo_protected": false,
       "height": 360,
-      "latency_ms": 8460,
+      "latency_ms": 4013,
       "geo_preserved": false,
-      "score": 156.25,
+      "score": 167.37,
       "epg": "iptvx_lite:trt-turk-tr"
     },
     {
@@ -539,9 +553,9 @@
       "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 1858,
+      "latency_ms": 155,
       "geo_preserved": false,
-      "score": 180.55,
+      "score": 184.81,
       "epg": "iptvx_lite:trt-avaz"
     },
     {
@@ -553,24 +567,10 @@
       "source": "free_tv_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 9190,
+      "latency_ms": 5942,
       "geo_preserved": false,
-      "score": 174.43,
+      "score": 182.55,
       "epg": "iptvx_lite:trt-avaz"
-    },
-    {
-      "id": "EuroStar.tr",
-      "name": "Euro Star",
-      "group": "Türkiyə",
-      "url": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
-      "logo": "https://i.imgur.com/kb165Ot.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 720,
-      "latency_ms": 3542,
-      "geo_preserved": false,
-      "score": 176.55,
-      "epg": ""
     },
     {
       "id": "EuroD.tr",
@@ -581,9 +581,9 @@
       "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 1780,
+      "latency_ms": 2467,
       "geo_preserved": false,
-      "score": 163.75,
+      "score": 162.03,
       "epg": ""
     },
     {
@@ -595,9 +595,9 @@
       "source": "qazim_all",
       "geo_protected": false,
       "height": 240,
-      "latency_ms": 5604,
+      "latency_ms": 5634,
       "geo_preserved": false,
-      "score": 138.79,
+      "score": 138.72,
       "epg": ""
     },
     {
@@ -608,10 +608,10 @@
       "logo": "https://i.imgur.com/3mEdjuq.png",
       "source": "iptv_org_az",
       "geo_protected": true,
-      "height": 1080,
-      "latency_ms": 3414,
-      "geo_preserved": false,
-      "score": 194.27,
+      "height": 0,
+      "latency_ms": 0,
+      "geo_preserved": true,
+      "score": 109.8,
       "epg": "iptvx_lite:cbc-sport"
     },
     {
@@ -664,10 +664,10 @@
       "logo": "https://i.imgur.com/ZhkZzLf.png",
       "source": "dearbulut_tr",
       "geo_protected": true,
-      "height": 1080,
-      "latency_ms": 10103,
-      "geo_preserved": false,
-      "score": 175.4,
+      "height": 0,
+      "latency_ms": 0,
+      "geo_preserved": true,
+      "score": 107.4,
       "epg": "iptvx_lite:a-spor-tr"
     },
     {
@@ -693,9 +693,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 5710,
+      "latency_ms": 9875,
       "geo_preserved": false,
-      "score": 183.12,
+      "score": 172.71,
       "epg": "iptv_epg_tr:HTSPOR.tr"
     },
     {
@@ -707,9 +707,9 @@
       "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3484,
+      "latency_ms": 5501,
       "geo_preserved": false,
-      "score": 176.49,
+      "score": 171.45,
       "epg": "iptv_epg_tr:FBTV.tr"
     },
     {
@@ -721,9 +721,9 @@
       "source": "dearbulut_az",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 1511,
+      "latency_ms": 1074,
       "geo_preserved": false,
-      "score": 197.42,
+      "score": 198.51,
       "epg": ""
     },
     {
@@ -758,43 +758,29 @@
       "id": "TRTHaber.tr",
       "name": "TRT Haber",
       "group": "Xəbər",
-      "url": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8",
-      "logo": "https://i.ibb.co/NCvRHC3/trt-haber.png",
-      "source": "rideordie16_tr",
+      "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+      "logo": "https://i.imgur.com/OVfo8Ab.png",
+      "source": "free_tv_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 1418,
+      "latency_ms": 1801,
       "geo_preserved": false,
-      "score": 181.65,
+      "score": 192.9,
       "epg": "iptvx_lite:trt-haber-hd"
     },
     {
       "id": "TRTHaber.tr",
       "name": "TRT Haber (Ehtiyat)",
       "group": "Xəbər",
-      "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
-      "logo": "https://i.imgur.com/OVfo8Ab.png",
-      "source": "free_tv_tr",
+      "url": "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8",
+      "logo": "https://i.ibb.co/NCvRHC3/trt-haber.png",
+      "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 6828,
+      "latency_ms": 635,
       "geo_preserved": false,
-      "score": 180.33,
+      "score": 183.61,
       "epg": "iptvx_lite:trt-haber-hd"
-    },
-    {
-      "id": "AHaber.tr",
-      "name": "A Haber",
-      "group": "Xəbər",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 1080,
-      "latency_ms": 10660,
-      "geo_preserved": false,
-      "score": 175.4,
-      "epg": "iptvx_lite:a-haber-tr"
     },
     {
       "id": "CNNTurk.tr",
@@ -805,9 +791,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3380,
+      "latency_ms": 4415,
       "geo_preserved": false,
-      "score": 169.95,
+      "score": 167.36,
       "epg": "iptvx_lite:cnn-turk"
     },
     {
@@ -819,23 +805,23 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 6733,
+      "latency_ms": 8919,
       "geo_preserved": false,
-      "score": 180.57,
+      "score": 175.1,
       "epg": "iptvx_lite:ntv-hd-tr"
     },
     {
       "id": "NTV.tr",
       "name": "NTV (Ehtiyat)",
       "group": "Xəbər",
-      "url": "https://dogus.daioncdn.net/ntv/ntv_720p.m3u8",
-      "logo": "https://i.ibb.co/gRR1zpm/ntv.png",
-      "source": "rideordie16_tr",
+      "url": "http://dygvideo.dygdigital.com/live/hls/ntv4puhu?m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/960px-NTV_%28Turkey%29_logo.svg.png",
+      "source": "qazim_all",
       "geo_protected": true,
-      "height": 720,
-      "latency_ms": 2114,
+      "height": 1080,
+      "latency_ms": 4717,
       "geo_preserved": false,
-      "score": 179.91,
+      "score": 168.01,
       "epg": "iptvx_lite:ntv-hd-tr"
     },
     {
@@ -847,9 +833,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3204,
+      "latency_ms": 3533,
       "geo_preserved": false,
-      "score": 192.39,
+      "score": 191.57,
       "epg": "iptv_epg_tr:HABERTURK.tr"
     },
     {
@@ -861,9 +847,9 @@
       "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 756,
+      "latency_ms": 772,
       "geo_preserved": false,
-      "score": 183.31,
+      "score": 183.27,
       "epg": "iptv_epg_tr:HABERGLOBAL.tr"
     },
     {
@@ -875,9 +861,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2133,
+      "latency_ms": 2746,
       "geo_preserved": false,
-      "score": 183.07,
+      "score": 181.53,
       "epg": "iptv_epg_tr:HABERGLOBAL.tr"
     },
     {
@@ -889,9 +875,9 @@
       "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 1806,
+      "latency_ms": 3258,
       "geo_preserved": false,
-      "score": 189.69,
+      "score": 186.05,
       "epg": "iptv_epg_tr:HalkTV.tr"
     },
     {
@@ -903,9 +889,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 5914,
+      "latency_ms": 9568,
       "geo_preserved": false,
-      "score": 185.62,
+      "score": 176.48,
       "epg": "iptv_epg_tr:HalkTV.tr"
     },
     {
@@ -917,9 +903,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2029,
+      "latency_ms": 3641,
       "geo_preserved": false,
-      "score": 183.33,
+      "score": 179.3,
       "epg": "iptv_epg_tr:TGRTHaber.tr"
     },
     {
@@ -931,9 +917,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 1802,
+      "latency_ms": 4164,
       "geo_preserved": false,
-      "score": 195.9,
+      "score": 189.99,
       "epg": "iptv_epg_tr:KANAL24.tr"
     },
     {
@@ -945,9 +931,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3793,
+      "latency_ms": 3970,
       "geo_preserved": false,
-      "score": 190.92,
+      "score": 190.47,
       "epg": "iptvx_lite:bloomberg-ht-tr"
     },
     {
@@ -959,9 +945,9 @@
       "source": "iptv_org_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4461,
+      "latency_ms": 7321,
       "geo_preserved": false,
-      "score": 171.85,
+      "score": 164.7,
       "epg": "iptvx_lite:bloomberg-ht-tr"
     },
     {
@@ -973,9 +959,9 @@
       "source": "free_tv_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 5018,
+      "latency_ms": 3422,
       "geo_preserved": false,
-      "score": 196.86,
+      "score": 200.84,
       "epg": "iptv_epg_tr:TRTWorld.tr"
     },
     {
@@ -987,23 +973,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4456,
+      "latency_ms": 6441,
       "geo_preserved": false,
-      "score": 189.26,
-      "epg": ""
-    },
-    {
-      "id": "CNBCe.tr",
-      "name": "CNBC-e",
-      "group": "Xəbər",
-      "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/CNBC-e_2025.svg/960px-CNBC-e_2025.svg.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 1080,
-      "latency_ms": 10353,
-      "geo_preserved": false,
-      "score": 175.4,
+      "score": 184.3,
       "epg": ""
     },
     {
@@ -1015,24 +987,10 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3464,
+      "latency_ms": 4379,
       "geo_preserved": false,
-      "score": 179.74,
+      "score": 177.45,
       "epg": ""
-    },
-    {
-      "id": "Ekoturk.tr",
-      "name": "Ekoturk",
-      "group": "Xəbər",
-      "url": "https://cdn.ekoturk.net/hls/master.m3u8",
-      "logo": "https://www.dsmart.com.tr/epg/images/0x60/5ffc18c6cfef0b15933a8b65",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 720,
-      "latency_ms": 7611,
-      "geo_preserved": false,
-      "score": 174.37,
-      "epg": "epgshare_tr1:EKOTÜRK.tr"
     },
     {
       "id": "FinansTurkTV.tr",
@@ -1043,9 +1001,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 859,
+      "latency_ms": 1692,
       "geo_preserved": false,
-      "score": 186.25,
+      "score": 184.17,
       "epg": ""
     },
     {
@@ -1057,9 +1015,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 7748,
+      "latency_ms": 9702,
       "geo_preserved": false,
-      "score": 179.03,
+      "score": 174.15,
       "epg": ""
     },
     {
@@ -1071,9 +1029,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 5879,
+      "latency_ms": 8304,
       "geo_preserved": false,
-      "score": 173.7,
+      "score": 167.64,
       "epg": ""
     },
     {
@@ -1085,9 +1043,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3816,
+      "latency_ms": 4845,
       "geo_preserved": false,
-      "score": 190.86,
+      "score": 188.29,
       "epg": ""
     },
     {
@@ -1099,9 +1057,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 4212,
+      "latency_ms": 6073,
       "geo_preserved": false,
-      "score": 189.87,
+      "score": 185.22,
       "epg": ""
     },
     {
@@ -1113,37 +1071,37 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3296,
+      "latency_ms": 4291,
       "geo_preserved": false,
-      "score": 192.16,
+      "score": 189.67,
       "epg": ""
     },
     {
       "id": "TRTCocuk.tr",
       "name": "TRT Çocuk",
       "group": "Uşaq və Sənədli",
-      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-      "logo": "https://i.imgur.com/QLFmD6d.png",
-      "source": "free_tv_tr",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8",
+      "logo": "https://i.ibb.co/mbvwYMB/trt-cocuk.png",
+      "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 6112,
+      "latency_ms": 1211,
       "geo_preserved": false,
-      "score": 182.12,
+      "score": 182.17,
       "epg": "iptvx_lite:trt-cocuk-tr"
     },
     {
       "id": "TRTCocuk.tr",
       "name": "TRT Çocuk (Ehtiyat)",
       "group": "Uşaq və Sənədli",
-      "url": "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8",
-      "logo": "https://i.ibb.co/mbvwYMB/trt-cocuk.png",
-      "source": "rideordie16_tr",
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+      "logo": "https://i.imgur.com/QLFmD6d.png",
+      "source": "free_tv_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 1524,
+      "latency_ms": 6850,
       "geo_preserved": false,
-      "score": 181.39,
+      "score": 180.28,
       "epg": "iptvx_lite:trt-cocuk-tr"
     },
     {
@@ -1155,9 +1113,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 1150,
+      "latency_ms": 1984,
       "geo_preserved": false,
-      "score": 175.53,
+      "score": 173.44,
       "epg": "iptvx_lite:cartoon-network"
     },
     {
@@ -1169,24 +1127,10 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4161,
+      "latency_ms": 6939,
       "geo_preserved": false,
-      "score": 178.0,
+      "score": 171.05,
       "epg": ""
-    },
-    {
-      "id": "MinikaGo.tr",
-      "name": "Minika Go",
-      "group": "Uşaq və Sənədli",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
-      "logo": "https://i.imgur.com/qIoipDq.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 720,
-      "latency_ms": 7818,
-      "geo_preserved": false,
-      "score": 168.86,
-      "epg": "epgshare_tr1:MİNİKA.GO.tr"
     },
     {
       "id": "TRTDiyanetCocuk.tr",
@@ -1197,9 +1141,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 8101,
+      "latency_ms": 9351,
       "geo_preserved": false,
-      "score": 173.15,
+      "score": 170.02,
       "epg": ""
     },
     {
@@ -1220,43 +1164,29 @@
       "id": "TRTMuzik.tr",
       "name": "TRT Müzik",
       "group": "Musiqi və Mədəniyyət",
-      "url": "https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8",
-      "logo": "https://i.ibb.co/4gbPpzC/trt-muzik.png",
-      "source": "rideordie16_tr",
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+      "logo": "https://i.imgur.com/fIVFCEd.png",
+      "source": "free_tv_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 598,
+      "latency_ms": 2478,
       "geo_preserved": false,
-      "score": 183.7,
+      "score": 191.21,
       "epg": "iptvx_lite:trt-muzik-tr"
     },
     {
       "id": "TRTMuzik.tr",
       "name": "TRT Müzik (Ehtiyat)",
       "group": "Musiqi və Mədəniyyət",
-      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
-      "logo": "https://i.imgur.com/fIVFCEd.png",
-      "source": "free_tv_tr",
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8",
+      "logo": "https://i.ibb.co/4gbPpzC/trt-muzik.png",
+      "source": "rideordie16_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 6190,
+      "latency_ms": 168,
       "geo_preserved": false,
-      "score": 181.93,
+      "score": 184.78,
       "epg": "iptvx_lite:trt-muzik-tr"
-    },
-    {
-      "id": "DreamTurk.tr",
-      "name": "Dream Turk",
-      "group": "Musiqi və Mədəniyyət",
-      "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
-      "logo": "https://i.imgur.com/vJ8VaZi.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 240,
-      "latency_ms": 7065,
-      "geo_preserved": false,
-      "score": 125.74,
-      "epg": ""
     },
     {
       "id": "KralPopTV.tr",
@@ -1267,9 +1197,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 5344,
+      "latency_ms": 8122,
       "geo_preserved": false,
-      "score": 172.04,
+      "score": 165.09,
       "epg": ""
     },
     {
@@ -1281,9 +1211,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 6743,
+      "latency_ms": 8676,
       "geo_preserved": false,
-      "score": 183.54,
+      "score": 178.71,
       "epg": ""
     },
     {
@@ -1295,9 +1225,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 1252,
+      "latency_ms": 1612,
       "geo_preserved": false,
-      "score": 175.27,
+      "score": 174.37,
       "epg": ""
     },
     {
@@ -1309,9 +1239,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2985,
+      "latency_ms": 3565,
       "geo_preserved": false,
-      "score": 180.94,
+      "score": 179.49,
       "epg": ""
     },
     {
@@ -1323,9 +1253,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2844,
+      "latency_ms": 4317,
       "geo_preserved": false,
-      "score": 181.29,
+      "score": 177.61,
       "epg": ""
     },
     {
@@ -1337,9 +1267,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3288,
+      "latency_ms": 3412,
       "geo_preserved": false,
-      "score": 180.18,
+      "score": 179.87,
       "epg": ""
     },
     {
@@ -1351,9 +1281,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2851,
+      "latency_ms": 3776,
       "geo_preserved": false,
-      "score": 181.27,
+      "score": 178.96,
       "epg": ""
     },
     {
@@ -1365,9 +1295,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3483,
+      "latency_ms": 5480,
       "geo_preserved": false,
-      "score": 191.69,
+      "score": 186.7,
       "epg": ""
     },
     {
@@ -1379,9 +1309,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3645,
+      "latency_ms": 5220,
       "geo_preserved": false,
-      "score": 191.29,
+      "score": 187.35,
       "epg": ""
     },
     {
@@ -1393,9 +1323,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3785,
+      "latency_ms": 5127,
       "geo_preserved": false,
-      "score": 190.94,
+      "score": 187.58,
       "epg": ""
     },
     {
@@ -1407,9 +1337,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3422,
+      "latency_ms": 4594,
       "geo_preserved": false,
-      "score": 191.84,
+      "score": 188.92,
       "epg": ""
     },
     {
@@ -1421,9 +1351,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3296,
+      "latency_ms": 6262,
       "geo_preserved": false,
-      "score": 192.16,
+      "score": 184.75,
       "epg": ""
     },
     {
@@ -1435,9 +1365,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 360,
-      "latency_ms": 2096,
+      "latency_ms": 3214,
       "geo_preserved": false,
-      "score": 163.16,
+      "score": 160.37,
       "epg": ""
     },
     {
@@ -1449,9 +1379,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2137,
+      "latency_ms": 2890,
       "geo_preserved": false,
-      "score": 183.06,
+      "score": 181.18,
       "epg": ""
     },
     {
@@ -1463,23 +1393,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3227,
+      "latency_ms": 4113,
       "geo_preserved": false,
-      "score": 192.33,
-      "epg": ""
-    },
-    {
-      "id": "AgroTV.tr",
-      "name": "Agro TV",
-      "group": "Digər",
-      "url": "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8",
-      "logo": "https://i.imgur.com/ls9NLa4.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 360,
-      "latency_ms": 9516,
-      "geo_preserved": false,
-      "score": 149.61,
+      "score": 190.12,
       "epg": ""
     },
     {
@@ -1491,9 +1407,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4485,
+      "latency_ms": 5791,
       "geo_preserved": false,
-      "score": 177.19,
+      "score": 173.92,
       "epg": ""
     },
     {
@@ -1505,9 +1421,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4608,
+      "latency_ms": 5640,
       "geo_preserved": false,
-      "score": 176.88,
+      "score": 174.3,
       "epg": ""
     },
     {
@@ -1519,9 +1435,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3286,
+      "latency_ms": 3974,
       "geo_preserved": false,
-      "score": 180.19,
+      "score": 178.47,
       "epg": ""
     },
     {
@@ -1533,9 +1449,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4510,
+      "latency_ms": 6642,
       "geo_preserved": false,
-      "score": 189.12,
+      "score": 183.8,
       "epg": ""
     },
     {
@@ -1547,9 +1463,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4331,
+      "latency_ms": 6102,
       "geo_preserved": false,
-      "score": 189.57,
+      "score": 185.15,
       "epg": ""
     },
     {
@@ -1561,9 +1477,9 @@
       "source": "iptv_org_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 1128,
+      "latency_ms": 1485,
       "geo_preserved": false,
-      "score": 173.18,
+      "score": 172.29,
       "epg": ""
     },
     {
@@ -1575,9 +1491,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2684,
+      "latency_ms": 3825,
       "geo_preserved": false,
-      "score": 181.69,
+      "score": 178.84,
       "epg": ""
     },
     {
@@ -1589,9 +1505,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 6218,
+      "latency_ms": 8774,
       "geo_preserved": false,
-      "score": 184.86,
+      "score": 178.47,
       "epg": ""
     },
     {
@@ -1603,9 +1519,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 480,
-      "latency_ms": 923,
+      "latency_ms": 1238,
       "geo_preserved": false,
-      "score": 144.09,
+      "score": 143.31,
       "epg": ""
     },
     {
@@ -1617,9 +1533,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 4041,
+      "latency_ms": 5947,
       "geo_preserved": false,
-      "score": 178.3,
+      "score": 173.53,
       "epg": ""
     },
     {
@@ -1631,9 +1547,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 3266,
+      "latency_ms": 4277,
       "geo_preserved": false,
-      "score": 180.24,
+      "score": 177.71,
       "epg": ""
     },
     {
@@ -1645,9 +1561,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4856,
+      "latency_ms": 5832,
       "geo_preserved": false,
-      "score": 176.26,
+      "score": 173.82,
       "epg": ""
     },
     {
@@ -1659,9 +1575,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3352,
+      "latency_ms": 4278,
       "geo_preserved": false,
-      "score": 192.02,
+      "score": 189.71,
       "epg": ""
     },
     {
@@ -1673,9 +1589,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3064,
+      "latency_ms": 4227,
       "geo_preserved": false,
-      "score": 180.74,
+      "score": 177.83,
       "epg": ""
     },
     {
@@ -1687,9 +1603,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4588,
+      "latency_ms": 5701,
       "geo_preserved": false,
-      "score": 176.93,
+      "score": 174.15,
       "epg": ""
     },
     {
@@ -1701,9 +1617,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 5908,
+      "latency_ms": 9794,
       "geo_preserved": false,
-      "score": 185.63,
+      "score": 175.92,
       "epg": ""
     },
     {
@@ -1715,9 +1631,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4037,
+      "latency_ms": 5754,
       "geo_preserved": false,
-      "score": 178.31,
+      "score": 174.02,
       "epg": ""
     },
     {
@@ -1729,9 +1645,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 576,
-      "latency_ms": 2421,
+      "latency_ms": 3625,
       "geo_preserved": false,
-      "score": 170.35,
+      "score": 167.34,
       "epg": ""
     },
     {
@@ -1743,9 +1659,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2430,
+      "latency_ms": 3358,
       "geo_preserved": false,
-      "score": 194.33,
+      "score": 192.0,
       "epg": ""
     },
     {
@@ -1757,9 +1673,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2810,
+      "latency_ms": 3649,
       "geo_preserved": false,
-      "score": 181.38,
+      "score": 179.28,
       "epg": ""
     },
     {
@@ -1771,9 +1687,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 1080,
-      "latency_ms": 4160,
+      "latency_ms": 6383,
       "geo_preserved": false,
-      "score": 190.0,
+      "score": 184.44,
       "epg": ""
     },
     {
@@ -1785,9 +1701,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4045,
+      "latency_ms": 5772,
       "geo_preserved": false,
-      "score": 178.29,
+      "score": 173.97,
       "epg": ""
     },
     {
@@ -1799,9 +1715,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4170,
+      "latency_ms": 5858,
       "geo_preserved": false,
-      "score": 177.97,
+      "score": 173.75,
       "epg": ""
     },
     {
@@ -1813,9 +1729,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3252,
+      "latency_ms": 3889,
       "geo_preserved": false,
-      "score": 192.27,
+      "score": 190.68,
       "epg": ""
     },
     {
@@ -1827,9 +1743,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3327,
+      "latency_ms": 4224,
       "geo_preserved": false,
-      "score": 192.08,
+      "score": 189.84,
       "epg": ""
     },
     {
@@ -1841,9 +1757,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2059,
+      "latency_ms": 2698,
       "geo_preserved": false,
-      "score": 181.25,
+      "score": 179.66,
       "epg": ""
     },
     {
@@ -1855,9 +1771,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 4399,
+      "latency_ms": 7147,
       "geo_preserved": false,
-      "score": 177.4,
+      "score": 170.53,
       "epg": ""
     },
     {
@@ -1869,9 +1785,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3258,
+      "latency_ms": 4080,
       "geo_preserved": false,
-      "score": 192.25,
+      "score": 190.2,
       "epg": ""
     },
     {
@@ -1883,9 +1799,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2237,
+      "latency_ms": 3327,
       "geo_preserved": false,
-      "score": 194.81,
+      "score": 192.08,
       "epg": ""
     },
     {
@@ -1897,9 +1813,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4040,
+      "latency_ms": 6109,
       "geo_preserved": false,
-      "score": 178.3,
+      "score": 173.13,
       "epg": ""
     },
     {
@@ -1911,9 +1827,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4237,
+      "latency_ms": 6248,
       "geo_preserved": false,
-      "score": 177.81,
+      "score": 172.78,
       "epg": ""
     },
     {
@@ -1925,9 +1841,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 480,
-      "latency_ms": 4759,
+      "latency_ms": 6725,
       "geo_preserved": false,
-      "score": 156.5,
+      "score": 151.59,
       "epg": ""
     },
     {
@@ -1939,9 +1855,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4193,
+      "latency_ms": 6509,
       "geo_preserved": false,
-      "score": 177.92,
+      "score": 172.13,
       "epg": ""
     },
     {
@@ -1953,9 +1869,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3169,
+      "latency_ms": 4191,
       "geo_preserved": false,
-      "score": 178.48,
+      "score": 175.92,
       "epg": ""
     },
     {
@@ -1967,9 +1883,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4172,
+      "latency_ms": 5873,
       "geo_preserved": false,
-      "score": 177.97,
+      "score": 173.72,
       "epg": ""
     },
     {
@@ -1981,23 +1897,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2734,
+      "latency_ms": 3506,
       "geo_preserved": false,
-      "score": 193.56,
-      "epg": ""
-    },
-    {
-      "id": "KanalDDrama.tr",
-      "name": "Kanal D Drama",
-      "group": "Digər",
-      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8",
-      "logo": "https://i.imgur.com/WIeZMKT.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 360,
-      "latency_ms": 3051,
-      "geo_preserved": false,
-      "score": 160.77,
+      "score": 191.63,
       "epg": ""
     },
     {
@@ -2009,9 +1911,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4097,
+      "latency_ms": 5506,
       "geo_preserved": false,
-      "score": 178.16,
+      "score": 174.63,
       "epg": ""
     },
     {
@@ -2023,9 +1925,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3990,
+      "latency_ms": 5139,
       "geo_preserved": false,
-      "score": 178.43,
+      "score": 175.55,
       "epg": ""
     },
     {
@@ -2037,9 +1939,9 @@
       "source": "dearbulut_tr",
       "geo_protected": true,
       "height": 720,
-      "latency_ms": 4330,
+      "latency_ms": 7347,
       "geo_preserved": false,
-      "score": 177.58,
+      "score": 170.03,
       "epg": ""
     },
     {
@@ -2051,9 +1953,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2977,
+      "latency_ms": 4149,
       "geo_preserved": false,
-      "score": 192.96,
+      "score": 190.03,
       "epg": ""
     },
     {
@@ -2065,9 +1967,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4051,
+      "latency_ms": 5953,
       "geo_preserved": false,
-      "score": 190.27,
+      "score": 185.52,
       "epg": ""
     },
     {
@@ -2079,9 +1981,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3362,
+      "latency_ms": 4089,
       "geo_preserved": false,
-      "score": 192.0,
+      "score": 190.18,
       "epg": ""
     },
     {
@@ -2093,9 +1995,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3782,
+      "latency_ms": 6055,
       "geo_preserved": false,
-      "score": 178.94,
+      "score": 173.26,
       "epg": ""
     },
     {
@@ -2107,9 +2009,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 3308,
+      "latency_ms": 6757,
       "geo_preserved": false,
-      "score": 192.13,
+      "score": 183.51,
       "epg": ""
     },
     {
@@ -2121,9 +2023,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 5410,
+      "latency_ms": 7196,
       "geo_preserved": false,
-      "score": 174.88,
+      "score": 170.41,
       "epg": ""
     },
     {
@@ -2135,9 +2037,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3377,
+      "latency_ms": 3995,
       "geo_preserved": false,
-      "score": 179.96,
+      "score": 178.41,
       "epg": "epgshare_tr1:LINETV.tr"
     },
     {
@@ -2149,9 +2051,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4045,
+      "latency_ms": 5925,
       "geo_preserved": false,
-      "score": 178.29,
+      "score": 173.59,
       "epg": ""
     },
     {
@@ -2163,9 +2065,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3924,
+      "latency_ms": 6233,
       "geo_preserved": false,
-      "score": 178.59,
+      "score": 172.82,
       "epg": ""
     },
     {
@@ -2177,9 +2079,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 576,
-      "latency_ms": 4245,
+      "latency_ms": 5979,
       "geo_preserved": false,
-      "score": 165.79,
+      "score": 161.45,
       "epg": ""
     },
     {
@@ -2191,9 +2093,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2147,
+      "latency_ms": 2889,
       "geo_preserved": false,
-      "score": 183.03,
+      "score": 181.18,
       "epg": ""
     },
     {
@@ -2205,23 +2107,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3270,
+      "latency_ms": 4188,
       "geo_preserved": false,
-      "score": 180.22,
-      "epg": ""
-    },
-    {
-      "id": "OBBTV.tr",
-      "name": "OBB TV",
-      "group": "Digər",
-      "url": "https://api-tv33.yayin.com.tr/ordubeltv/video.m3u8",
-      "logo": "https://obbtv.com/obbtv-yeni/assets/logo.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 1080,
-      "latency_ms": 7657,
-      "geo_preserved": false,
-      "score": 181.26,
+      "score": 177.93,
       "epg": ""
     },
     {
@@ -2233,9 +2121,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4039,
+      "latency_ms": 5257,
       "geo_preserved": false,
-      "score": 178.3,
+      "score": 175.26,
       "epg": ""
     },
     {
@@ -2247,9 +2135,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2923,
+      "latency_ms": 3624,
       "geo_preserved": false,
-      "score": 193.09,
+      "score": 191.34,
       "epg": ""
     },
     {
@@ -2261,9 +2149,9 @@
       "source": "iptv_org_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2160,
+      "latency_ms": 2758,
       "geo_preserved": false,
-      "score": 178.6,
+      "score": 177.1,
       "epg": ""
     },
     {
@@ -2275,23 +2163,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4440,
+      "latency_ms": 8246,
       "geo_preserved": false,
-      "score": 189.3,
-      "epg": ""
-    },
-    {
-      "id": "PowerTV.tr",
-      "name": "Power TV (Turkiye) (Ehtiyat)",
-      "group": "Digər",
-      "url": "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8",
-      "logo": "https://i.imgur.com/XSL1gd7.png",
-      "source": "iptv_org_tr",
-      "geo_protected": false,
-      "height": 1080,
-      "latency_ms": 6964,
-      "geo_preserved": false,
-      "score": 180.59,
+      "score": 179.78,
       "epg": ""
     },
     {
@@ -2303,9 +2177,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4593,
+      "latency_ms": 8813,
       "geo_preserved": false,
-      "score": 188.92,
+      "score": 178.37,
       "epg": ""
     },
     {
@@ -2317,9 +2191,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 1871,
+      "latency_ms": 2586,
       "geo_preserved": false,
-      "score": 183.72,
+      "score": 181.94,
       "epg": ""
     },
     {
@@ -2331,9 +2205,9 @@
       "source": "iptv_org_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4201,
+      "latency_ms": 6096,
       "geo_preserved": false,
-      "score": 175.5,
+      "score": 170.76,
       "epg": ""
     },
     {
@@ -2345,9 +2219,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2352,
+      "latency_ms": 3104,
       "geo_preserved": false,
-      "score": 194.52,
+      "score": 192.64,
       "epg": ""
     },
     {
@@ -2359,9 +2233,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4052,
+      "latency_ms": 5877,
       "geo_preserved": false,
-      "score": 178.27,
+      "score": 173.71,
       "epg": ""
     },
     {
@@ -2373,9 +2247,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4809,
+      "latency_ms": 5912,
       "geo_preserved": false,
-      "score": 176.38,
+      "score": 173.62,
       "epg": ""
     },
     {
@@ -2387,9 +2261,23 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4225,
+      "latency_ms": 5509,
       "geo_preserved": false,
-      "score": 177.84,
+      "score": 174.63,
+      "epg": ""
+    },
+    {
+      "id": "ThaqalaynTV.tr",
+      "name": "Thaqalayn TV",
+      "group": "Digər",
+      "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
+      "logo": "https://i.imgur.com/u02FSgI.png",
+      "source": "dearbulut_tr",
+      "geo_protected": false,
+      "height": 480,
+      "latency_ms": 3361,
+      "geo_preserved": false,
+      "score": 138.0,
       "epg": ""
     },
     {
@@ -2401,9 +2289,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4051,
+      "latency_ms": 5906,
       "geo_preserved": false,
-      "score": 178.27,
+      "score": 173.63,
       "epg": ""
     },
     {
@@ -2415,9 +2303,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4338,
+      "latency_ms": 7369,
       "geo_preserved": false,
-      "score": 189.56,
+      "score": 181.98,
       "epg": ""
     },
     {
@@ -2429,9 +2317,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2633,
+      "latency_ms": 3477,
       "geo_preserved": false,
-      "score": 193.82,
+      "score": 191.71,
       "epg": ""
     },
     {
@@ -2443,9 +2331,9 @@
       "source": "free_tv_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 5858,
+      "latency_ms": 4876,
       "geo_preserved": false,
-      "score": 194.75,
+      "score": 197.21,
       "epg": ""
     },
     {
@@ -2457,9 +2345,9 @@
       "source": "free_tv_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2249,
+      "latency_ms": 475,
       "geo_preserved": false,
-      "score": 191.78,
+      "score": 196.21,
       "epg": ""
     },
     {
@@ -2471,9 +2359,9 @@
       "source": "free_tv_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 6096,
+      "latency_ms": 5498,
       "geo_preserved": false,
-      "score": 182.16,
+      "score": 183.66,
       "epg": ""
     },
     {
@@ -2485,9 +2373,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3447,
+      "latency_ms": 4037,
       "geo_preserved": false,
-      "score": 179.78,
+      "score": 178.31,
       "epg": ""
     },
     {
@@ -2499,9 +2387,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 6878,
+      "latency_ms": 8703,
       "geo_preserved": false,
-      "score": 183.21,
+      "score": 178.64,
       "epg": ""
     },
     {
@@ -2513,9 +2401,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2445,
+      "latency_ms": 4290,
       "geo_preserved": false,
-      "score": 194.29,
+      "score": 189.68,
       "epg": "iptvx_lite:tv4-ternopil"
     },
     {
@@ -2527,9 +2415,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4501,
+      "latency_ms": 5970,
       "geo_preserved": false,
-      "score": 177.15,
+      "score": 173.47,
       "epg": ""
     },
     {
@@ -2541,9 +2429,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 480,
-      "latency_ms": 2803,
+      "latency_ms": 4077,
       "geo_preserved": false,
-      "score": 161.39,
+      "score": 158.21,
       "epg": ""
     },
     {
@@ -2555,9 +2443,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 3297,
+      "latency_ms": 4041,
       "geo_preserved": false,
-      "score": 180.16,
+      "score": 178.3,
       "epg": ""
     },
     {
@@ -2569,9 +2457,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 468,
-      "latency_ms": 2653,
+      "latency_ms": 3878,
       "geo_preserved": false,
-      "score": 149.77,
+      "score": 146.71,
       "epg": ""
     },
     {
@@ -2583,9 +2471,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 4592,
+      "latency_ms": 7952,
       "geo_preserved": false,
-      "score": 188.92,
+      "score": 180.52,
       "epg": ""
     },
     {
@@ -2597,23 +2485,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 4023,
+      "latency_ms": 5813,
       "geo_preserved": false,
-      "score": 178.34,
-      "epg": ""
-    },
-    {
-      "id": "VavTV.tr",
-      "name": "Vav TV",
-      "group": "Digər",
-      "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8",
-      "logo": "https://i.imgur.com/jw0gB8L.png",
-      "source": "dearbulut_tr",
-      "geo_protected": false,
-      "height": 1080,
-      "latency_ms": 7798,
-      "geo_preserved": false,
-      "score": 180.91,
+      "score": 173.87,
       "epg": ""
     },
     {
@@ -2625,9 +2499,9 @@
       "source": "iptv_org_tr",
       "geo_protected": false,
       "height": 720,
-      "latency_ms": 2519,
+      "latency_ms": 3407,
       "geo_preserved": false,
-      "score": 179.7,
+      "score": 177.48,
       "epg": ""
     },
     {
@@ -2639,9 +2513,9 @@
       "source": "dearbulut_tr",
       "geo_protected": false,
       "height": 1080,
-      "latency_ms": 2743,
+      "latency_ms": 3731,
       "geo_preserved": false,
-      "score": 193.54,
+      "score": 191.07,
       "epg": ""
     }
   ],
@@ -2653,16 +2527,16 @@
       "reason": "https://az.tvstream.az/hls/stream5/stream.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
-      "channel_id": "CBCSport.az",
-      "name": "CBC Sport",
-      "url": "https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
-      "reason": "https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8: Connection reset by peer"
-    },
-    {
       "channel_id": "XezerXeber.az",
       "name": "Xəzər Xəbər",
       "url": "https://www.xezerxeber.az/stream/index.m3u8",
       "reason": "https://www.xezerxeber.az/stream/index.m3u8: Server returned 4XX Client Error, but not one of 40{0,1,3,4}"
+    },
+    {
+      "channel_id": "CBCSport.az",
+      "name": "CBC Sport",
+      "url": "https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8",
+      "reason": "https://mn-nl.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8: Connection reset by peer"
     },
     {
       "channel_id": "AznewsTV.az",
@@ -2671,10 +2545,10 @@
       "reason": "https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8: Server returned 404 Not Found"
     },
     {
-      "channel_id": "AzTV.az",
-      "name": "AzTV",
-      "url": "https://str.yodacdn.net/azertv/index.m3u8",
-      "reason": "https://str.yodacdn.net/azertv/index.m3u8: Server returned 403 Forbidden (access denied)"
+      "channel_id": "KNMusicTV.az",
+      "name": "KN Music TV",
+      "url": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
+      "reason": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
       "channel_id": "SesTV.az",
@@ -2683,16 +2557,10 @@
       "reason": "http://145.239.37.125:20458/maksimtv/maksimtv/chunklist_w1215296059.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
-      "channel_id": "MedeniyyetTV.az",
-      "name": "Mədəniyyət TV",
-      "url": "https://str.yodacdn.net/medeniyyettele/index.m3u8",
-      "reason": "https://str.yodacdn.net/medeniyyettele/index.m3u8: Server returned 403 Forbidden (access denied)"
-    },
-    {
-      "channel_id": "KNMusicTV.az",
-      "name": "KN Music TV",
-      "url": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
-      "reason": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8: Server returned 403 Forbidden (access denied)"
+      "channel_id": "AzTV.az",
+      "name": "AzTV",
+      "url": "https://str.yodacdn.net/azertv/index.m3u8",
+      "reason": "https://str.yodacdn.net/azertv/index.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
       "channel_id": "XezerTV.az",
@@ -2701,28 +2569,10 @@
       "reason": "https://xezer.tvstream.az/hls/stream/index.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
-      "channel_id": "TRT1.tr",
-      "name": "TRT 1",
-      "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
-      "reason": "https://tv-trt1.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)"
-    },
-    {
       "channel_id": "KNMusicTV.az",
       "name": "KN Music TV",
       "url": "https://cdn4.yayin.com.tr/kntv/video.m3u8",
       "reason": "https://cdn4.yayin.com.tr/kntv/video.m3u8: Server returned 403 Forbidden (access denied)"
-    },
-    {
-      "channel_id": "TRTSpor.tr",
-      "name": "TRT Spor",
-      "url": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8",
-      "reason": "https://tv-trtspor1.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)"
-    },
-    {
-      "channel_id": "TRTSporYildiz.tr",
-      "name": "TRT Spor Yıldız",
-      "url": "https://tv-trtspor2.medya.trt.com.tr/master.m3u8",
-      "reason": "https://tv-trtspor2.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
       "channel_id": "TRTBelgesel.tr",
@@ -2731,34 +2581,10 @@
       "reason": "https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8: Server returned 5XX Server Error reply"
     },
     {
-      "channel_id": "CBC.az",
-      "name": "CBC",
-      "url": "http://185.118.50.218/cbc/video.m3u8",
-      "reason": "http://185.118.50.218/cbc/video.m3u8: Connection timed out"
-    },
-    {
-      "channel_id": "DunyaTV.az",
-      "name": "Dünya TV",
-      "url": "http://185.118.50.218/dunyatv/video.m3u8",
-      "reason": "http://185.118.50.218/dunyatv/video.m3u8: Connection timed out"
-    },
-    {
       "channel_id": "MedeniyyetTV.az",
       "name": "Mədəniyyət TV",
       "url": "http://185.32.44.154/medeniyyet/index.m3u8",
       "reason": "http://185.32.44.154/medeniyyet/index.m3u8: Connection timed out"
-    },
-    {
-      "channel_id": "IctimaiTV.az",
-      "name": "İctimai TV",
-      "url": "https://live.itv.az/itv.m3u8",
-      "reason": "https://live.itv.az/itv.m3u8: Connection timed out"
-    },
-    {
-      "channel_id": "RealTV.az",
-      "name": "Real TV",
-      "url": "http://185.118.50.218/realtv/video.m3u8",
-      "reason": "http://185.118.50.218/realtv/video.m3u8: Connection timed out"
     },
     {
       "channel_id": "ArasTV.tr",
@@ -2767,28 +2593,16 @@
       "reason": "http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8: Server returned 404 Not Found"
     },
     {
-      "channel_id": "AyazTV.az",
-      "name": "Ayaz TV",
-      "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8",
-      "reason": "timeout"
-    },
-    {
       "channel_id": "BirTV.tr",
       "name": "Bir TV",
       "url": "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8",
       "reason": "https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8: Server returned 404 Not Found"
     },
     {
-      "channel_id": "DisneyJr.tr",
-      "name": "Disney Jr.",
-      "url": "https://saran-live.ercdn.net/disneyjunior/index.m3u8",
-      "reason": "https://saran-live.ercdn.net/disneyjunior/index.m3u8: Server returned 401 Unauthorized (authorization failed)"
-    },
-    {
       "channel_id": "extra-trtebailkokul.tr",
       "name": "TRT EBA Ilkokul",
       "url": "https://tv-e-okul00.medya.trt.com.tr/master.m3u8",
-      "reason": "https://tv-e-okul00.medya.trt.com.tr/master.m3u8: Invalid data found when processing input"
+      "reason": "timeout"
     },
     {
       "channel_id": "extra-trtebalise.tr",
@@ -2797,10 +2611,16 @@
       "reason": "timeout"
     },
     {
-      "channel_id": "A2.tr",
-      "name": "A2",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8",
+      "channel_id": "AHaber.tr",
+      "name": "A Haber",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
       "reason": "timeout"
+    },
+    {
+      "channel_id": "DisneyJr.tr",
+      "name": "Disney Jr.",
+      "url": "https://saran-live.ercdn.net/disneyjunior/index.m3u8",
+      "reason": "https://saran-live.ercdn.net/disneyjunior/index.m3u8: Server returned 401 Unauthorized (authorization failed)"
     },
     {
       "channel_id": "FX.tr",
@@ -2815,16 +2635,34 @@
       "reason": "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8: Server returned 404 Not Found"
     },
     {
+      "channel_id": "CNBCe.tr",
+      "name": "CNBC-e",
+      "url": "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+      "reason": "timeout"
+    },
+    {
+      "channel_id": "DreamTurk.tr",
+      "name": "Dream Turk",
+      "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
+      "reason": "timeout"
+    },
+    {
+      "channel_id": "Ekoturk.tr",
+      "name": "Ekoturk",
+      "url": "https://cdn.ekoturk.net/hls/master.m3u8",
+      "reason": "timeout"
+    },
+    {
+      "channel_id": "KanalDDrama.tr",
+      "name": "Kanal D Drama",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8",
+      "reason": "no video stream"
+    },
+    {
       "channel_id": "KRT.tr",
       "name": "KRT",
       "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8",
       "reason": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8: Server returned 403 Forbidden (access denied)"
-    },
-    {
-      "channel_id": "SemerkandTV.tr",
-      "name": "Semerkand TV",
-      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
-      "reason": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8: Server returned 404 Not Found"
     },
     {
       "channel_id": "Kanal7.tr",
@@ -2833,10 +2671,28 @@
       "reason": "timeout"
     },
     {
+      "channel_id": "SemerkandTV.tr",
+      "name": "Semerkand TV",
+      "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8",
+      "reason": "https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8: Server returned 404 Not Found"
+    },
+    {
       "channel_id": "SZC.tr",
       "name": "Sözcü TV",
       "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8",
       "reason": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8: Server returned 403 Forbidden (access denied)"
+    },
+    {
+      "channel_id": "MinikaCocuk.tr",
+      "name": "Minika Cocuk",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+      "reason": "timeout"
+    },
+    {
+      "channel_id": "MinikaGo.tr",
+      "name": "Minika Go",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+      "reason": "timeout"
     },
     {
       "channel_id": "TJKTV2.tr",
@@ -2857,22 +2713,16 @@
       "reason": "https://tv-trtgenc.medya.trt.com.tr/master.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
+      "channel_id": "ShowTurk.tr",
+      "name": "Show Türk",
+      "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+      "reason": "timeout"
+    },
+    {
       "channel_id": "TJKTV.tr",
       "name": "TJK TV",
       "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
       "reason": "https://tjktv-live.tjk.org/tjktv.m3u8: Server returned 404 Not Found"
-    },
-    {
-      "channel_id": "MinikaCocuk.tr",
-      "name": "Minika Cocuk",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
-      "reason": "timeout"
-    },
-    {
-      "channel_id": "ThaqalaynTV.tr",
-      "name": "Thaqalayn TV",
-      "url": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8",
-      "reason": "http://62.60.207.173:8080/hls/thaqalayn/index.m3u8: Connection timed out"
     },
     {
       "channel_id": "ANews.tr",
@@ -2881,15 +2731,21 @@
       "reason": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
-      "channel_id": "DMAX.tr",
-      "name": "DMAX",
-      "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8",
-      "reason": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8: Server returned 403 Forbidden (access denied)"
+      "channel_id": "EuroStar.tr",
+      "name": "Euro Star",
+      "url": "https://parsa-tv.ya267961.workers.dev/Euro-Star",
+      "reason": "https://parsa-tv.ya267961.workers.dev/Euro-Star: Server returned 5XX Server Error reply"
     },
     {
-      "channel_id": "ShowTurk.tr",
-      "name": "Show Türk",
-      "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+      "channel_id": "TRTSporYildiz.tr",
+      "name": "TRT Spor Yıldız",
+      "url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
+      "reason": "timeout"
+    },
+    {
+      "channel_id": "TRTWorld.tr",
+      "name": "TRT World",
+      "url": "https://cdn.pishow.tv/ott/live/266/master.m3u8",
       "reason": "timeout"
     },
     {
@@ -2899,28 +2755,16 @@
       "reason": "https://saran-live.ercdn.net/babytv/index.m3u8: Server returned 401 Unauthorized (authorization failed)"
     },
     {
-      "channel_id": "Eurosport1.fr",
-      "name": "Eurosport 1 Turkiye",
-      "url": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85",
-      "reason": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85: Input/output error"
-    },
-    {
-      "channel_id": "TRTSporYildiz.tr",
-      "name": "TRT Spor Yıldız",
-      "url": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
-      "reason": "timeout"
-    },
-    {
       "channel_id": "Eurosport2.fr",
       "name": "Eurosport 2 Turkiye",
       "url": "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8",
       "reason": "https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8: Input/output error"
     },
     {
-      "channel_id": "TRTWorld.tr",
-      "name": "TRT World",
-      "url": "https://cdn.pishow.tv/ott/live/266/master.m3u8",
-      "reason": "timeout"
+      "channel_id": "Eurosport1.fr",
+      "name": "Eurosport 1 Turkiye",
+      "url": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85",
+      "reason": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85: Input/output error"
     },
     {
       "channel_id": "TRT1.tr",
@@ -2929,10 +2773,10 @@
       "reason": "https://tv-trt1.medya.trt.com.tr/master_720.m3u8: Server returned 403 Forbidden (access denied)"
     },
     {
-      "channel_id": "KanalD.tr",
-      "name": "Kanal D",
-      "url": "http://89.187.191.41/Kanal-D-HD-TR/video.m3u8",
-      "reason": "http://89.187.191.41/Kanal-D-HD-TR/video.m3u8: Server returned 404 Not Found"
+      "channel_id": "VavTV.tr",
+      "name": "Vav TV",
+      "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8",
+      "reason": "timeout"
     },
     {
       "channel_id": "KanalD.tr",
@@ -2941,10 +2785,40 @@
       "reason": "https://demiroren-live.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web&ce=3: Server returned 403 Forbidden (access denied)"
     },
     {
+      "channel_id": "KanalD.tr",
+      "name": "Kanal D",
+      "url": "http://89.187.191.41/Kanal-D-HD-TR/video.m3u8",
+      "reason": "http://89.187.191.41/Kanal-D-HD-TR/video.m3u8: Server returned 404 Not Found"
+    },
+    {
       "channel_id": "ATV.tr",
       "name": "ATV",
       "url": "http://89.187.191.41/ATV-HD-TR/video.m3u8",
       "reason": "http://89.187.191.41/ATV-HD-TR/video.m3u8: Server returned 404 Not Found"
+    },
+    {
+      "channel_id": "NOWTV.tr",
+      "name": "NOW TV",
+      "url": "https://c.fulltvizle.com/fox/tracks-v1a1/mono.m3u8",
+      "reason": "https://c.fulltvizle.com/fox/tracks-v1a1/mono.m3u8: Input/output error"
+    },
+    {
+      "channel_id": "StarTV.tr",
+      "name": "Star TV",
+      "url": "https://dogus-live.daioncdn.net/startv/startv_720p.m3u8",
+      "reason": "https://dogus-live.daioncdn.net/startv/startv_720p.m3u8: Server returned 403 Forbidden (access denied)"
+    },
+    {
+      "channel_id": "ATVAvrupa.tr",
+      "name": "ATV Avrupa",
+      "url": "https://tgn.bozztv.com/dvrfl05/gin-atvavrupa/tracks-v1a1/mono.m3u8",
+      "reason": "https://tgn.bozztv.com/dvrfl05/gin-atvavrupa/tracks-v1a1/mono.m3u8: Server returned 403 Forbidden (access denied)"
+    },
+    {
+      "channel_id": "ShowTurk.tr",
+      "name": "Show Türk",
+      "url": "https://raw.githubusercontent.com/rideordie16/YouTube/main/ch/showturk.m3u8",
+      "reason": "https://raw.githubusercontent.com/rideordie16/YouTube/main/ch/showturk.m3u8: Invalid data found when processing input"
     }
   ]
 }
